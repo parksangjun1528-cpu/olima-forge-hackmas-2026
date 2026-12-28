@@ -1,0 +1,126 @@
+{
+  "status": "PRIVATE_REVIEW_NOT_PUBLISHED",
+  "files": [
+    {
+      "path": "demo/after.mp4",
+      "sha256": "c9968cc93ce8ae0a90a9fdbe669c9fdbfddfc05c33cc45de8ced86d4e7ad079d",
+      "bytes": 12729
+    },
+    {
+      "path": "demo/before.mp4",
+      "sha256": "09888d93ffa26cc6b014b02d60c176da9798eba1a887fed7d3b30d9c2c33791e",
+      "bytes": 18345
+    },
+    {
+      "path": "demo/index.html",
+      "sha256": "80dd179f783631c5d8c1d58b72edcdf16dba34006aa355979b459d1cf22acf0f",
+      "bytes": 6448
+    },
+    {
+      "path": "demo/planner_core.js",
+      "sha256": "db094cd50627ffcd047c591a3c8cebbe2e0994ea63b09ec4d0a308e2b83c2da2",
+      "bytes": 1666
+    },
+    {
+      "path": "demo/planner_ui.js",
+      "sha256": "94006c73a0de433b1bd249956c1713d41a5f48f77aee70350c25d7ea4f58977e",
+      "bytes": 619
+    },
+    {
+      "path": "demo/style.css",
+      "sha256": "854414a838a25b8c23f80fe04f91a8aa4ec6e53905ce4b70c2c6e1214d466603",
+      "bytes": 1773
+    },
+    {
+      "path": "evidence/browser_evidence.json",
+      "sha256": "508fe8a08c057099715df9c32437833dc2f0e931058c739506c0805fa26e55f8",
+      "bytes": 830
+    },
+    {
+      "path": "evidence/EVIDENCE_CARD.md",
+      "sha256": "ad3a42ccca12033854d6c526ea80b4e4f07975c93cc7690e27a2ae2a65de9e6b",
+      "bytes": 1592
+    },
+    {
+      "path": "evidence/sprite_evidence.json",
+      "sha256": "9486c1a4b1ce0fbaf2219f3c93be27ba47d50d1428988211332d5ea8d01a8901",
+      "bytes": 1071
+    },
+    {
+      "path": "evidence/three_ai_evidence.json",
+      "sha256": "3b2ab8829b2b71b7993a9d69c77006489280c7589c972efd1e24f7142bdf44a1",
+      "bytes": 709
+    },
+    {
+      "path": "planner/golden_cases.json",
+      "sha256": "edd691e11677a1a4407290e2f3b8bb94556b5e2068949871421295dba02254a9",
+      "bytes": 1147
+    },
+    {
+      "path": "planner/module_planner.py",
+      "sha256": "2babf6e224592fe7df4ff9d8f3b93b88330ea4ea71b4126c8052e72adf1d3875",
+      "bytes": 4989
+    },
+    {
+      "path": "planner/test_module_planner.py",
+      "sha256": "6784d770a7be9d2b3253c5a1fa4690a9529469799e7446603ddf0242a7b630fb",
+      "bytes": 2501
+    },
+    {
+      "path": "planner/test_preview.js",
+      "sha256": "17e0cb0bf62463e31cdb996f6bee85aa1d2ca7e81d5c1ac0b04a8410cfb1efd1",
+      "bytes": 529
+    },
+    {
+      "path": "planner/test_ui_event.js",
+      "sha256": "3748554602bed65c9dbfabd62507295c3ce36f3808121d13a0b6fc3d6a4fcf4c",
+      "bytes": 1238
+    },
+    {
+      "path": "README.md",
+      "sha256": "68a979981e8086f2c42a52524fef2cf3a9832ff67081eebdb927059f8ea53102",
+      "bytes": 3072
+    },
+    {
+      "path": "team/ForgeTeam.cs",
+      "sha256": "207d236fe8b8cad6bf014a65f79654d5f9cac5c86a8faf3a0aca29fcf85f55b1",
+      "bytes": 13730
+    },
+    {
+      "path": "team/README.md",
+      "sha256": "6c0556dcd7b7dc5315f0207c89f838946fcb048628885774a9165621e3fc7115",
+      "bytes": 1533
+    },
+    {
+      "path": "worker/agent_review.py",
+      "sha256": "9c4cca4d2a8baa76aa6d7f114682e864eee2a763fd4de4d3b9d9d4b209bf4590",
+      "bytes": 13150
+    },
+    {
+      "path": "worker/README.md",
+      "sha256": "284a36a67ba5dac828521c92b2467c5b9af757c79944f653cc1e59a98f975c23",
+      "bytes": 4080
+    },
+    {
+      "path": "worker/synthetic_config.json",
+      "sha256": "7d463abb75717927a1f2a1f6b8b142a0c5f135e4dd9f130f2cfeabd19d0b8c57",
+      "bytes": 754
+    },
+    {
+      "path": "worker/synthetic_contents.json",
+      "sha256": "cc0ac52b98068f27395b0ef0fdd5a18fe642780b4cac408840ed1c7debab8368",
+      "bytes": 431
+    },
+    {
+      "path": "worker/test_review.py",
+      "sha256": "9a3a14ab80116c78dd1190269d941ea5728e312695e43d5e8dc424fed6aaf722",
+      "bytes": 4150
+    }
+  ],
+  "source_pins_verified": 22,
+  "delta": "two documentation files updated for actual R10 browser QA; one sanitized evidence summary added",
+  "public_code_adequacy": "HOLD",
+  "license_owner_approval": "HOLD",
+  "historical_browser_QA": "PASS_R10_ONLY",
+  "public_host_verified": false
+}

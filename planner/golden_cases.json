@@ -1,0 +1,76 @@
+[
+  {
+    "genre": "RPG",
+    "addons": [],
+    "order": [
+      "core",
+      "movement",
+      "hud",
+      "save",
+      "inventory",
+      "qa"
+    ],
+    "conflicts": []
+  },
+  {
+    "genre": "RACING",
+    "addons": [],
+    "order": [
+      "core",
+      "movement",
+      "hud",
+      "qa",
+      "race_game",
+      "realtime_mode",
+      "save"
+    ],
+    "conflicts": []
+  },
+  {
+    "genre": "ASSET_ONLY",
+    "addons": [],
+    "order": [
+      "core",
+      "qa",
+      "asset_preview"
+    ],
+    "conflicts": []
+  },
+  {
+    "genre": "TURN_BASED",
+    "addons": [
+      "realtime_mode"
+    ],
+    "order": [
+      "core",
+      "turn_mode",
+      "hud",
+      "save",
+      "qa",
+      "movement",
+      "realtime_mode"
+    ],
+    "conflicts": [
+      [
+        "realtime_mode",
+        "turn_mode"
+      ]
+    ]
+  },
+  {
+    "genre": "IDLE_RPG",
+    "addons": [
+      "asset_preview"
+    ],
+    "order": [
+      "core",
+      "hud",
+      "save",
+      "inventory",
+      "qa",
+      "fictional_autoplay",
+      "asset_preview"
+    ],
+    "conflicts": []
+  }
+]

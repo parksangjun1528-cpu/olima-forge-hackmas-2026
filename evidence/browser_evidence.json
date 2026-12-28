@@ -1,0 +1,35 @@
+{
+  "scope": "historical actual local clean Chrome profiles on frozen R10",
+  "profiles": [
+    {
+      "viewport": [
+        1600,
+        1000
+      ],
+      "normal_plan": true,
+      "conflict": true,
+      "reload_reset": true,
+      "no_horizontal_overflow": true,
+      "recorded_clip_playback_started_count": 2,
+      "page_errors": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "normal_plan": true,
+      "conflict": true,
+      "reload_reset": true,
+      "no_horizontal_overflow": true,
+      "recorded_clip_playback_started_count": 2,
+      "page_errors": 0
+    }
+  ],
+  "external_page_requests": 0,
+  "actual_models": 0,
+  "actual_engines": 0,
+  "visual_screenshots_inspected": 4,
+  "public_host_verified": false,
+  "actual_production_execution": false
+}

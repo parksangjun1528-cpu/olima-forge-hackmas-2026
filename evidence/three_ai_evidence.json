@@ -1,0 +1,27 @@
+{
+  "type": "historical_actual_typed_shared_planning",
+  "stages": [
+    {
+      "provider": "ChatGPT",
+      "typed_result": "A",
+      "elapsed_ms": 2467
+    },
+    {
+      "provider": "Gemini",
+      "typed_result": "OK",
+      "elapsed_ms": 2046
+    },
+    {
+      "provider": "Claude",
+      "typed_result": "PASS",
+      "elapsed_ms": 2324
+    }
+  ],
+  "total_ms": 6837,
+  "scope": "one synthetic asset planning task, no engine dispatch",
+  "current_live_session": false,
+  "actual_provider_calls_per_provider_limit": 1,
+  "private_data_sent": false,
+  "key_persisted": false,
+  "cost_condition": "user attested free-eligible conditions; settlement not independently audited"
+}
