@@ -1,0 +1,4 @@
+# OLIMA Forge ? Kimchi Edition (Windows source snapshot)
+Latest contest UI snapshot, exported from the author's desktop on 2027-01-02. Original untouched.
+The public archive contains application source and six food visual assets. Private machine paths and project identifiers are replaced with unconfigured placeholders; account credentials, local runtime state, logs, private project design documents and two optional tray binaries are not included. This is a source snapshot, not a fully configured distribution. Windows, Python 3.11+ and a supported browser are prerequisites; see Start_OLIMA_Forge.cmd. Engine/provider integrations require independent setup. The separate Hack-mas repository records the Sprite connector proof and offline evidence. The latest Windows launcher was not demonstrated running on Sprite as an end-to-end engine pipeline. No claims of complete engine/provider operation are made.
+
